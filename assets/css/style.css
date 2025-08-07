@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #000;
+    color: #fff;
+}
+
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 2px solid #33a8db;
+    background-image:
+        url(/assets/img/banner.png),
+        radial-gradient(circle at center, #00283cf2 0%, #000000f2 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left left;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 580px;
+    margin: 0 40px;
+
+}
+
+.logo{
+    text-align: center;
+    background-color: #001823f2;
+    align-content: center;
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    padding: 8px 16px;
+    border-radius: 200px;
+    margin-bottom: 20px;
+}
+
+.logo img{
+    display: block;
+    width: 300px;
+}
+
+.banner-content .content h1{
+    color: #33a8db;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-bottom: 20px;
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.banner-content p{
+    font-size: 23px;
+    font-weight: 100;
+    line-height: 30px;
+    margin-bottom: 40px;
+}
+
+.content .button{
+    color: #33a8db;
+    border: 2px solid #33a8db;
+    background-color: transparent;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 15px;
+    padding: 16px 40px;
+    letter-spacing: 3px;
+}
+
+#course-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    border-bottom: 2px solid #33a8db;
+}
+
+#course-content .course-modules{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 200px;
+    max-width: 1000px;
+}
+
+.course-modules h2{
+    text-transform: uppercase;
+    color: #33a8db;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+.course-modules p{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 100;
+    margin-bottom: 15px;
+}
+
+.module{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:#2e2e2e;
+    padding: 30px;
+    text-align: center;
+    margin: 30px 0;
+    font-size: 16px;
+    width: 600px;
+    height: 25px;
+    box-sizing: border-box;
+    border-radius: 50px;
+    border: 1px solid #33a8db;
+    box-shadow: inset 0 8px 10px rgba(0, 0, 0, 0.5);
+    font-weight: 200;
+}
+
+.module span{
+    color: #33a8db;
+    font-weight: 400;
+    margin-right: 7px;
+}
+
+#transform-world{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 65vh;
+    background-image: url(/assets/img/woman-code.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    border-bottom: 2px solid #33a8db;
+}
+
+#transform-world p{
+    display: flex;
+    justify-content: center;
+    width: 280px;
+    text-transform: lowercase;
+    font-weight: 900;
+    font-size: 45px;
+    margin-left:250px;
+    text-shadow: 3px 3px 1px #33a8db;
+}
+
+#professional-challenges{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    border-bottom: 2px solid #33a8db;
+}
+
+.challenges{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 700px;
+}
+
+.challenges h2{
+    text-transform: uppercase;
+    color: #33a8db;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    font-size: 30px;
+    text-align: center;
+}
+
+.challenges p{
+    text-align: center;
+    font-size: 14px;
+    font-weight: 100;
+    margin-top: 30px;
+}
+
+footer{
+    text-align: center;
+    margin-top: 65px;
+    margin-bottom: 30px;
+}
+
+footer p{
+    text-align: center;
+    font-size: 17px;
+    font-weight: 200;
+    margin-top: 18px;
+}
+
+footer a{
+    color: #33a8db;
+    text-decoration: none;
+    font-weight: 600;
+}
